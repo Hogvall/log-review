@@ -4,7 +4,7 @@ Personal project for fun :)
 
 Paste a Warcraft Logs report and find out what killed you, whether you could have avoided it, and why your DPS is behind similar players.
 
-https://orange-yak.spcf.app/
+Live site: https://orange-yak.spcf.app/
 
 ## Setup
 
